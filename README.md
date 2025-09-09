@@ -3,9 +3,14 @@
 A full-stack web application for managing tasks, built with MongoDB, Express.js, React.js, Node.js (MERN stack), incorporating TypeScript and Redux for enhanced type safety and state management.
 
 # Screenshots
-![Screenshot 2025-03-23 222638](https://github.com/user-attachments/assets/19b6f6ef-847f-49d6-8294-56bae58826cf)
-![Screenshot 2025-03-23 223015](https://github.com/user-attachments/assets/a38241d3-0802-41c0-883b-8a1f13508b31)
-![Screenshot 2025-03-23 223039](https://github.com/user-attachments/assets/2b8c7e5a-d023-4f29-9c10-646ba8ce31e2)
+<img width="1864" height="915" alt="Screenshot 2025-09-09 123151" src="https://github.com/user-attachments/assets/65227ad1-d827-474c-ac8f-f4fb919a9809" />
+<img width="1899" height="945" alt="Screenshot 2025-09-09 123305" src="https://github.com/user-attachments/assets/a8ba09ec-839d-4259-b8d7-ca4c1578508e" />
+<img width="1905" height="945" alt="Screenshot 2025-09-09 123437" src="https://github.com/user-attachments/assets/0a496662-d36f-4ade-9aee-8b9609c53b16" />
+<img width="1919" height="963" alt="image" src="https://github.com/user-attachments/assets/b6d41ccd-f459-44ed-ba84-e241eda0f975" />
+
+
+
+
 
 
 ## Features
@@ -28,6 +33,6 @@ A full-stack web application for managing tasks, built with MongoDB, Express.js,
 
 ## Screenshots
 
-![Screenshot_2024-08-24_20_00_34](https://github.com/user-attachments/assets/97e114ff-e7f8-41f9-a590-a769ff46ea8e)
-![Screenshot_2024-08-24_20_00_25](https://github.com/user-attachments/assets/e57269ac-12a4-4e9f-9e06-81c16dab3c4b)
-![Screenshot_2024-08-24_20_01_11](https://github.com/user-attachments/assets/1821c694-6f66-4753-9858-1a7359901dc0)
+<img width="1899" height="945" alt="Screenshot 2025-09-09 123305" src="https://github.com/user-attachments/assets/63cac1a6-e23f-4cc2-852f-d2dd800216b3" />
+<img width="1745" height="746" alt="Screenshot 2025-09-09 123720" src="https://github.com/user-attachments/assets/5418773b-934c-4480-b8f3-31b536c94df0" />
+
