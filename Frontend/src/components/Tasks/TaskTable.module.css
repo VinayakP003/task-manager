@@ -1,0 +1,39 @@
+.taskTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: white;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 1rem;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+}
+
+.taskTable th,
+.taskTable td {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 16px;
+    text-align: left;
+}
+
+.taskTable th {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-weight: bold;
+    color: white;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+}
+
+.taskTable tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.taskTable tbody tr {
+    background: rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+}
+
+.taskTable button {
+    margin-right: 8px;
+}

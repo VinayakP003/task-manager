@@ -1,0 +1,76 @@
+
+.form {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border-radius: 1.5rem;
+    padding: 3rem;
+    margin-bottom: 1rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.input {
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid transparent;
+    border-radius: 1rem;
+    width: 100%;
+    padding: 1rem 1.25rem;
+    color: #2d3748;
+    line-height: 1.25;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.input:focus {
+    outline: none;
+    border-color: #38b2ac;
+    background: rgba(255, 255, 255, 1);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(56, 178, 172, 0.2);
+}
+
+.button {
+    background: linear-gradient(135deg, #38b2ac 0%, #319795 100%);
+    color: white;
+    font-weight: bold;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    position: relative;
+    overflow: hidden;
+}
+
+.button:hover {
+    background: linear-gradient(135deg, #319795 0%, #2c7a7b 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(56, 178, 172, 0.4);
+}
+
+.button:active {
+    transform: translateY(-1px);
+}
+
+label {
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+a {
+    transition: all 0.3s ease;
+    color: #38b2ac;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #319795;
+    text-shadow: 0 0 8px rgba(56, 178, 172, 0.6);
+}
